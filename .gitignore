@@ -1,0 +1,13 @@
+Downloads/
+Game/
+*.zip
+*.zip.00?
+*.download
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+.env
+
+__pycache__/
+*.py[cod]

@@ -1,0 +1,16 @@
+name: Verify release tooling
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify manifests, project descriptor and verifier tests
+        run: python3 -m unittest discover -s tests -v
